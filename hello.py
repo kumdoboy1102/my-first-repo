@@ -1,3 +1,3 @@
 import datetime import date
 print("Hello, GitHub!")
-print("오늘 날짜:", date.today())
+print(f"오늘 날짜: {date.today()}")
